@@ -1,48 +1,48 @@
-# Orchestrated Multi-Agent Portfolio Audit - 2026-12-07
+# Orchestrated Multi-Agent Portfolio Audit - 2026-12-08
 
 ### Portfolio Performance vs Benchmark
 
 * **First Recorded Trade**: 2021-04-16
 * **Valuation Date**: 2026-12-07
-* **Portfolio XIRR**: **-4.03%** (Current Traded Positions Value: ₹511,049)
-* **Benchmark XIRR**: **8.41%** (Simulated Benchmark Value: ₹692,337)
+* **Portfolio XIRR**: **-4.43%** (Current Traded Positions Value: ₹506,171)
+* **Benchmark XIRR**: **8.06%** (Simulated Benchmark Value: ₹686,399)
 * *Benchmark: Nifty 50 (^NSEI; Nifty 50 TRI is not available on Yahoo Finance)*
 
 #### Holding-Level XIRR (From Trade Cash Flows)
 
 | Symbol     |   Held Qty |   Traded Qty | Current Value   | XIRR    | History              |
 |:-----------|-----------:|-------------:|:----------------|:--------|:---------------------|
-| NIPNIT     |         76 |           76 | ₹2,912          | 40.79%  | Full                 |
-| KOTAKBKETF |         30 |           30 | ₹1,998          | 40.54%  | Full                 |
-| FEDBAN     |         48 |           48 | ₹17,208         | 32.17%  | Full                 |
-| IDECEL     |       1500 |         1500 | ₹18,045         | 30.10%  | Full                 |
-| GAIL       |         61 |           61 | ₹11,981         | 21.35%  | Full                 |
+| KOTAKBKETF |         30 |           30 | ₹2,001          | 41.25%  | Full                 |
+| FEDBAN     |         48 |           48 | ₹17,083         | 31.88%  | Full                 |
+| IDECEL     |       1500 |         1500 | ₹17,910         | 29.52%  | Full                 |
+| NIPNIT     |         76 |           76 | ₹2,785          | 28.74%  | Full                 |
+| GAIL       |         61 |           61 | ₹11,729         | 19.33%  | Full                 |
 | ICINIF     |         86 |           86 | ₹25,140         | 17.28%  | Full                 |
-| GUJPPL     |         20 |           20 | ₹3,307          | 16.09%  | Full                 |
-| BHAELE     |         80 |           48 | ₹20,203         | 16.07%  | Partial (48/80 sh)   |
-| SEQSCI     |         10 |           10 | ₹2,346          | 15.49%  | Full                 |
+| GUJPPL     |         20 |           20 | ₹3,361          | 16.51%  | Full                 |
+| BHAELE     |         80 |           48 | ₹20,186         | 16.04%  | Partial (48/80 sh)   |
 | ENGIND     |         21 |           21 | ₹4,866          | 15.17%  | Full                 |
-| DRREDD     |          6 |            6 | ₹8,622          | 11.62%  | Full                 |
-| NHPC       |         55 |           55 | ₹4,344          | 10.87%  | Full                 |
-| HDF250     |         24 |           24 | ₹4,376          | 8.00%   | Full                 |
-| TATGLO     |         30 |           30 | ₹34,122         | 7.44%   | Full                 |
-| NTPC       |         12 |           12 | ₹3,945          | 6.14%   | Full                 |
-| TATPOW     |          8 |            8 | ₹2,632          | 5.38%   | Full                 |
-| PETLNG     |         14 |           14 | ₹4,717          | 3.94%   | Full                 |
-| HINPET     |         14 |           14 | ₹5,341          | 1.78%   | Full                 |
+| SEQSCI     |         10 |           10 | ₹2,307          | 15.06%  | Full                 |
+| NHPC       |         55 |           55 | ₹4,309          | 10.57%  | Full                 |
+| DRREDD     |          6 |            6 | ₹8,302          | 9.30%   | Full                 |
+| HDF250     |         24 |           24 | ₹4,360          | 7.15%   | Full                 |
+| TATGLO     |         30 |           30 | ₹33,534         | 7.07%   | Full                 |
+| NTPC       |         12 |           12 | ₹3,864          | 5.41%   | Full                 |
+| PETLNG     |         14 |           14 | ₹4,830          | 5.24%   | Full                 |
+| TATPOW     |          8 |            8 | ₹2,584          | 4.74%   | Full                 |
+| HINPET     |         14 |           14 | ₹5,315          | 1.52%   | Full                 |
 | MIR150     |        194 |          194 | ₹4,524          | 1.21%   | Full                 |
-| JSWENE     |         54 |           54 | ₹26,460         | -0.96%  | Full                 |
-| ONGC       |         39 |           39 | ₹8,813          | -5.14%  | Full                 |
-| RELIND     |         76 |           74 | ₹99,086         | -6.88%  | Partial (74/76 sh)   |
+| JSWENE     |         54 |           54 | ₹26,352         | -1.10%  | Full                 |
+| ONGC       |         39 |           39 | ₹8,663          | -6.37%  | Full                 |
+| RELIND     |         76 |           74 | ₹99,278         | -6.81%  | Partial (74/76 sh)   |
 | GUJGA      |          7 |            7 | ₹2,808          | -7.38%  | Full                 |
-| ASHLEY     |        106 |           53 | ₹7,961          | -8.77%  | Partial (53/106 sh)  |
-| HDFBAN     |        130 |           75 | ₹65,175         | -8.92%  | Partial (75/130 sh)  |
-| SJVLIM     |         67 |           67 | ₹3,645          | -14.42% | Full                 |
-| WIPRO      |        220 |          170 | ₹34,153         | -16.20% | Partial (170/220 sh) |
-| JIOFIN     |         53 |           28 | ₹6,087          | -17.17% | Partial (28/53 sh)   |
+| HDFBAN     |        130 |           75 | ₹64,657         | -9.10%  | Partial (75/130 sh)  |
+| ASHLEY     |        106 |           53 | ₹7,869          | -9.14%  | Partial (53/106 sh)  |
+| SJVLIM     |         67 |           67 | ₹3,625          | -14.57% | Full                 |
+| JIOFIN     |         53 |           28 | ₹6,062          | -17.31% | Partial (28/53 sh)   |
+| WIPRO      |        220 |          170 | ₹33,233         | -17.32% | Partial (170/220 sh) |
 | ICIGOL     |        250 |          250 | ₹27,577         | -25.80% | Full                 |
-| ICIPSE     |        193 |          193 | ₹30,255         | -45.95% | Full                 |
-| LIC        |         80 |           45 | ₹18,400         | -49.03% | Partial (45/80 sh)   |
+| ICIPSE     |        193 |          193 | ₹28,828         | -49.28% | Full                 |
+| LIC        |         80 |           45 | ₹18,225         | -49.44% | Partial (45/80 sh)   |
 
 #### Trade History Coverage Gaps
 
@@ -60,61 +60,61 @@
 ### Asset Health Assessment
 | Symbol     | Sector               | Weight   | Total Return   | Trailing Stop   | Decision    | Action                              | Reasoning                                                                                                                                                                                                                                                      | Thesis Status   |   Conviction |
 |:-----------|:---------------------|:---------|:---------------|:----------------|:------------|:------------------------------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------------|-------------:|
-| HDFBAN     | Banking              | 17.1%    | +18.07%        | N/A             | TRIM        | Trim 70 sh (~₹60,830) → 7.9% weight | Position cap breach: Weight 17.1% exceeds max position limit (8.0%); trim required.                                                                                                                                                                            | INTACT          |            5 |
-| RELIND     | Oil & Gas            | 15.4%    | +15.56%        | N/A             | TRIM        | Trim 37 sh (~₹49,543) → 7.9% weight | Position cap breach: Weight 15.4% exceeds max position limit (8.0%); trim required.                                                                                                                                                                            | INTACT          |            5 |
-| WIPRO      | IT                   | 6.7%     | -15.02%        | N/A             | SELL        | Exit all 220 sh (~₹44,198)          | Thesis invalidated: Price ₹200.90 <= invalidation price ₹208.04.                                                                                                                                                                                               | INVALIDATED     |            4 |
-| TATGLO     | Consumption          | 5.2%     | +42.06%        | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹1137.40 moving sideways between 50 DMA (₹1040.74) and 200 DMA (₹1085.23); conviction (3/5) thesis INTACT above invalidation (₹736.57).                                                                                              | INTACT          |            3 |
-| BHAELE     | Defense              | 5.1%     | +166.68%       | ₹330.97         | HOLD        | Hold                                | Consolidation hold: Price ₹420.90 moving sideways between 50 DMA (₹389.84) and 200 DMA (₹412.36); conviction (3/5) thesis INTACT above invalidation (₹145.20).                                                                                                 | INTACT          |            3 |
-| LIC        | Insurance            | 4.9%     | -54.47%        | N/A             | SELL        | Exit all 80 sh (~₹32,712)           | Thesis invalidated: Price ₹408.90 <= invalidation price ₹790.25.                                                                                                                                                                                               | INVALIDATED     |            4 |
-| ICIPSE     | Commodities          | 4.6%     | -37.61%        | N/A             | SELL        | Exit all 193 sh (~₹30,255)          | Thesis invalidated: Price ₹156.76 <= invalidation price ₹231.16.                                                                                                                                                                                               | INVALIDATED     |            3 |
+| HDFBAN     | Banking              | 17.1%    | +17.13%        | N/A             | TRIM        | Trim 70 sh (~₹60,347) → 7.9% weight | Position cap breach: Weight 17.1% exceeds max position limit (8.0%); trim required.                                                                                                                                                                            | INTACT          |            5 |
+| RELIND     | Oil & Gas            | 15.5%    | +15.79%        | N/A             | TRIM        | Trim 37 sh (~₹49,639) → 8.0% weight | Position cap breach: Weight 15.5% exceeds max position limit (8.0%); trim required.                                                                                                                                                                            | INTACT          |            5 |
+| WIPRO      | IT                   | 6.6%     | -17.31%        | N/A             | SELL        | Exit all 220 sh (~₹43,008)          | Thesis invalidated: Price ₹195.49 <= invalidation price ₹208.04.                                                                                                                                                                                               | INVALIDATED     |            4 |
+| BHAELE     | Defense              | 5.1%     | +166.46%       | ₹330.97         | HOLD        | Hold                                | Consolidation hold: Price ₹420.55 moving sideways between 50 DMA (₹389.38) and 200 DMA (₹412.43); conviction (3/5) thesis INTACT above invalidation (₹145.20).                                                                                                 | INTACT          |            3 |
+| TATGLO     | Consumption          | 5.1%     | +39.62%        | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹1117.80 moving sideways between 50 DMA (₹1037.67) and 200 DMA (₹1085.26); conviction (3/5) thesis INTACT above invalidation (₹736.57).                                                                                              | INTACT          |            3 |
+| LIC        | Insurance            | 4.9%     | -54.90%        | N/A             | SELL        | Exit all 80 sh (~₹32,400)           | Thesis invalidated: Price ₹405.00 <= invalidation price ₹790.25.                                                                                                                                                                                               | INVALIDATED     |            4 |
+| ICIPSE     | Commodities          | 4.4%     | -40.55%        | N/A             | SELL        | Exit all 193 sh (~₹28,828)          | Thesis invalidated: Price ₹149.37 <= invalidation price ₹231.16.                                                                                                                                                                                               | INVALIDATED     |            3 |
 | ICIGOL     | Commodities          | 4.2%     | -20.49%        | N/A             | SELL        | Exit all 250 sh (~₹27,577)          | Thesis invalidated: Price ₹110.31 <= invalidation price ₹131.80.                                                                                                                                                                                               | INVALIDATED     |            2 |
-| JSWENE     | Power                | 4.0%     | -3.68%         | N/A             | SELL        | Exit all 54 sh (~₹26,460)           | Trend exit: month-end close ₹478.20 < 10-month average ₹523.98. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            3 |
+| JSWENE     | Power                | 4.0%     | -4.07%         | N/A             | SELL        | Exit all 54 sh (~₹26,352)           | Trend exit: month-end close ₹478.20 < 10-month average ₹523.98. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            3 |
 | ICINIF     | Broad Market         | 3.8%     | +7.84%         | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +7.84%, position weight 3.8%; conviction (4/5) thesis INTACT above invalidation (₹238.55).                                                                                                                | INTACT          |            4 |
-| LGELEC     | Consumer Electronics | 3.4%     | +52.04%        | ₹1285.20        | ACCUMULATE  | ACCUMULATE (next monthly review)    | Accumulation channel intact; scheduled for next monthly review.                                                                                                                                                                                                | INTACT          |            4 |
-| IDECEL     | Telecom              | 2.7%     | +62.79%        | ₹11.05          | SELL        | Exit all 1500 sh (~₹18,045)         | Trend exit: month-end close ₹11.64 < 10-month average ₹12.16. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                      | INTACT          |            2 |
-| FEDBAN     | Banking              | 2.6%     | +139.18%       | ₹264.63         | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +139.18%, position weight 2.6%; conviction (4/5) thesis INTACT above invalidation (₹131.90).                                                                                                              | INTACT          |            4 |
-| ASHLEY     | Auto                 | 2.4%     | +51.75%        | ₹147.37         | SELL        | Exit all 106 sh (~₹15,921)          | Trend exit: month-end close ₹152.22 < 10-month average ₹161.32. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            4 |
-| TATCAP     | Financial Services   | 2.3%     | +2.70%         | N/A             | HOLD        | Hold                                | Pullback hold: Price ₹334.80 < 200 DMA (₹337.35) with return +2.70%; thesis remains INTACT above invalidation (₹286.88).                                                                                                                                       | INTACT          |            4 |
-| GAIL       | Oil & Gas            | 1.8%     | +26.27%        | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +26.27%, position weight 1.8%; conviction (4/5) thesis INTACT above invalidation (₹136.88).                                                                                                               | INTACT          |            4 |
-| JIOFIN     | Financial Services   | 1.7%     | -6.37%         | N/A             | SELL        | Exit all 53 sh (~₹11,522)           | Trend exit: month-end close ₹224.55 < 10-month average ₹234.16. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            3 |
-| NTPGRE     | Power                | 1.7%     | -24.68%        | N/A             | SELL        | Exit all 138 sh (~₹11,226)          | Thesis invalidated: Price ₹81.35 <= invalidation price ₹99.36.                                                                                                                                                                                                 | INVALIDATED     |            3 |
-| ONGC       | Oil & Gas            | 1.3%     | -7.21%         | N/A             | SELL        | Exit all 39 sh (~₹8,813)            | Trend exit: month-end close ₹223.40 < 10-month average ₹242.76. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            4 |
-| DRREDD     | Pharma               | 1.3%     | +21.00%        | N/A             | ACCUMULATE  | ACCUMULATE (next monthly review)    | Accumulation channel intact; scheduled for next monthly review.                                                                                                                                                                                                | INTACT          |            5 |
-| HINPET     | Oil & Gas            | 0.8%     | +2.55%         | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹381.50 moving sideways between 50 DMA (₹361.84) and 200 DMA (₹365.92); conviction (3/5) thesis INTACT above invalidation (₹342.25).                                                                                                 | INTACT          |            3 |
+| LGELEC     | Consumer Electronics | 3.5%     | +54.02%        | ₹1285.20        | ACCUMULATE  | ACCUMULATE (next monthly review)    | Accumulation channel intact; scheduled for next monthly review.                                                                                                                                                                                                | INTACT          |            4 |
+| IDECEL     | Telecom              | 2.7%     | +61.57%        | ₹11.05          | SELL        | Exit all 1500 sh (~₹17,910)         | Trend exit: month-end close ₹11.64 < 10-month average ₹12.16. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                      | INTACT          |            2 |
+| FEDBAN     | Banking              | 2.6%     | +137.44%       | ₹264.63         | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +137.44%, position weight 2.6%; conviction (4/5) thesis INTACT above invalidation (₹131.90).                                                                                                              | INTACT          |            4 |
+| ASHLEY     | Auto                 | 2.4%     | +50.01%        | ₹147.37         | SELL        | Exit all 106 sh (~₹15,739)          | Trend exit: month-end close ₹152.22 < 10-month average ₹161.32. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            4 |
+| TATCAP     | Financial Services   | 2.4%     | +3.53%         | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹337.50 moving sideways between 50 DMA (₹332.33) and 200 DMA (₹337.46); conviction (4/5) thesis INTACT above invalidation (₹286.88).                                                                                                 | INTACT          |            4 |
+| GAIL       | Oil & Gas            | 1.8%     | +23.61%        | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +23.61%, position weight 1.8%; conviction (4/5) thesis INTACT above invalidation (₹136.88).                                                                                                               | INTACT          |            4 |
+| JIOFIN     | Financial Services   | 1.7%     | -6.75%         | N/A             | SELL        | Exit all 53 sh (~₹11,474)           | Trend exit: month-end close ₹224.55 < 10-month average ₹234.16. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            3 |
+| NTPGRE     | Power                | 1.7%     | -25.02%        | N/A             | SELL        | Exit all 138 sh (~₹11,175)          | Thesis invalidated: Price ₹80.98 <= invalidation price ₹99.36.                                                                                                                                                                                                 | INVALIDATED     |            3 |
+| ONGC       | Oil & Gas            | 1.3%     | -8.79%         | N/A             | SELL        | Exit all 39 sh (~₹8,663)            | Trend exit: month-end close ₹223.40 < 10-month average ₹242.76. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            4 |
+| DRREDD     | Pharma               | 1.3%     | +16.50%        | N/A             | ACCUMULATE  | ACCUMULATE (next monthly review)    | Accumulation channel intact; scheduled for next monthly review.                                                                                                                                                                                                | INTACT          |            5 |
+| HINPET     | Oil & Gas            | 0.8%     | +2.05%         | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹379.65 moving sideways between 50 DMA (₹361.43) and 200 DMA (₹366.21); conviction (3/5) thesis INTACT above invalidation (₹342.25).                                                                                                 | INTACT          |            3 |
 | ENGIND     | Infrastructure       | 0.7%     | +29.80%        | N/A             | VERIFY DATA | Verify price data before acting     | Unreliable price data: As-of (2026-09-26) price ₹314.08 differs from broker price ₹231.70 by +35.6% (limit ±25%); check ticker or corporate action.; evaluation incomplete.                                                                                    | INTACT          |            3 |
-| PETLNG     | Oil & Gas            | 0.7%     | +6.75%         | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +6.75%, position weight 0.7%; conviction (4/5) thesis INTACT above invalidation (₹277.73).                                                                                                                | INTACT          |            4 |
+| PETLNG     | Oil & Gas            | 0.7%     | +9.32%         | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +9.32%, position weight 0.7%; conviction (4/5) thesis INTACT above invalidation (₹277.73).                                                                                                                | INTACT          |            4 |
 | MIR150     | Broad Market         | 0.7%     | +0.56%         | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹23.32 moving sideways between 50 DMA (₹22.54) and 200 DMA (₹22.71); conviction (4/5) thesis INTACT above invalidation (₹20.41).                                                                                                     | INTACT          |            4 |
-| HDF250     | Broad Market         | 0.7%     | +3.54%         | N/A             | ACCUMULATE  | ACCUMULATE (next monthly review)    | Accumulation channel intact; scheduled for next monthly review.                                                                                                                                                                                                | INTACT          |            4 |
-| NHPC       | Power                | 0.7%     | +35.21%        | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹78.99 moving sideways between 50 DMA (₹75.42) and 200 DMA (₹76.87); conviction (3/5) thesis INTACT above invalidation (₹53.75).                                                                                                     | INTACT          |            3 |
-| NTPC       | Power                | 0.6%     | +18.58%        | N/A             | SELL        | Exit all 12 sh (~₹3,945)            | Trend exit: month-end close ₹335.35 < 10-month average ₹348.66. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            5 |
-| SJVLIM     | Power                | 0.6%     | -37.89%        | N/A             | SELL        | Exit all 67 sh (~₹3,645)            | Thesis invalidated: Price ₹54.40 <= invalidation price ₹80.58.                                                                                                                                                                                                 | INVALIDATED     |            3 |
-| GUJPPL     | Infrastructure       | 0.5%     | +93.65%        | ₹133.52         | HOLD        | Hold                                | Consolidation hold: Price ₹165.34 moving sideways between 50 DMA (₹165.99) and 200 DMA (₹154.29); conviction (3/5) thesis INTACT above invalidation (₹78.55).                                                                                                  | INTACT          |            3 |
-| NIPNIT     | IT                   | 0.4%     | +18.39%        | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +18.39%, position weight 0.4%; conviction (4/5) thesis INTACT above invalidation (₹28.48).                                                                                                                | INTACT          |            4 |
+| HDF250     | Broad Market         | 0.7%     | +3.17%         | N/A             | ACCUMULATE  | ACCUMULATE (next monthly review)    | Accumulation channel intact; scheduled for next monthly review.                                                                                                                                                                                                | INTACT          |            4 |
+| NHPC       | Power                | 0.7%     | +34.12%        | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹78.35 moving sideways between 50 DMA (₹75.36) and 200 DMA (₹76.86); conviction (3/5) thesis INTACT above invalidation (₹53.75).                                                                                                     | INTACT          |            3 |
+| NTPC       | Power                | 0.6%     | +16.15%        | N/A             | SELL        | Exit all 12 sh (~₹3,864)            | Trend exit: month-end close ₹335.35 < 10-month average ₹348.66. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            5 |
+| SJVLIM     | Power                | 0.6%     | -38.22%        | N/A             | SELL        | Exit all 67 sh (~₹3,625)            | Thesis invalidated: Price ₹54.11 <= invalidation price ₹80.58.                                                                                                                                                                                                 | INVALIDATED     |            3 |
+| GUJPPL     | Infrastructure       | 0.5%     | +96.85%        | ₹133.52         | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +96.85%, position weight 0.5%; conviction (3/5) thesis INTACT above invalidation (₹78.55).                                                                                                                | INTACT          |            3 |
 | GUJGA      | Oil & Gas            | 0.4%     | -14.32%        | N/A             | VERIFY DATA | Verify price data before acting     | invalidation breached on broker price (₹401.15 <= ₹430.75); live price unreliable — verify before acting. Unreliable price data: As-of (2026-09-26) price ₹236.02 differs from broker price ₹401.15 by -41.2% (limit ±25%); check ticker or corporate action.. | INVALIDATED     |            3 |
-| TATPOW     | Power                | 0.4%     | +16.03%        | N/A             | SELL        | Exit all 8 sh (~₹2,632)             | Trend exit: month-end close ₹323.05 < 10-month average ₹375.19. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            4 |
-| SEQSCI     | Pharma               | 0.4%     | +90.06%        | ₹208.60         | SELL        | Exit all 10 sh (~₹2,346)            | Trend exit: month-end close ₹229.15 < 10-month average ₹233.73. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            2 |
-| KOTAKBKETF | Banking              | 0.3%     | +11.80%        | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +11.80%, position weight 0.3%; conviction (4/5) thesis INTACT above invalidation (₹52.42).                                                                                                                | INTACT          |            4 |
+| NIPNIT     | IT                   | 0.4%     | +13.26%        | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +13.26%, position weight 0.4%; conviction (4/5) thesis INTACT above invalidation (₹28.48).                                                                                                                | INTACT          |            4 |
+| TATPOW     | Power                | 0.4%     | +13.92%        | N/A             | SELL        | Exit all 8 sh (~₹2,584)             | Trend exit: month-end close ₹323.05 < 10-month average ₹375.19. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            4 |
+| SEQSCI     | Pharma               | 0.4%     | +86.88%        | ₹208.60         | SELL        | Exit all 10 sh (~₹2,307)            | Trend exit: month-end close ₹229.15 < 10-month average ₹233.73. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            2 |
+| KOTAKBKETF | Banking              | 0.3%     | +11.99%        | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +11.99%, position weight 0.3%; conviction (4/5) thesis INTACT above invalidation (₹52.42).                                                                                                                | INTACT          |            4 |
 
 ### Market Trend and Re-entry Watchlist
-* 🟢 Market trend RISK-ON: Nifty ETF ₹295.10 vs 200-day average ₹272.86 (±2% band) — no market-wide action
+* 🟢 Market trend RISK-ON: Nifty ETF ₹293.94 vs 200-day average ₹272.85 (±2% band) — no market-wide action
 * Sold stocks watched for re-entry: none
 
 ### Sector Concentration Metrics
-* **Oil & Gas**: 20.5%
+* **Oil & Gas**: 20.6%
 * **Banking**: 20.0%
-* **Commodities**: 8.7%
+* **Commodities**: 8.6%
 * **Power**: 7.9%
-* **IT**: 7.1%
-* **Consumption**: 5.2%
-* **Broad Market**: 5.1%
+* **IT**: 7.0%
+* **Broad Market**: 5.2%
 * **Defense**: 5.1%
+* **Consumption**: 5.1%
 * **Insurance**: 4.9%
 * **Financial Services**: 4.1%
-* **Consumer Electronics**: 3.4%
+* **Consumer Electronics**: 3.5%
 * **Telecom**: 2.7%
 * **Auto**: 2.4%
-* **Pharma**: 1.7%
-* **Infrastructure**: 1.2%
+* **Pharma**: 1.6%
+* **Infrastructure**: 1.3%
 * **Financials (combined)**: 29.0%
 ### Risk Factor Groups Concentration
 
@@ -122,10 +122,10 @@ Portfolio exposure across macro risk buckets (Risk Cap: **25.0%**):
 
 | Risk Group        | Exposure   | Cap   | Status    | Top Constituents                                                                        |
 |:------------------|:-----------|:------|:----------|:----------------------------------------------------------------------------------------|
-| Financials        | 29.0%      | 25.0% | ⚠️ BREACH | FEDBAN (2.6%), HDFBAN (17.1%), KOTAKBKETF (0.3%), JIOFIN (1.7%), TATCAP (2.3%), +1 more |
-| Energy & Power    | 28.4%      | 25.0% | ⚠️ BREACH | TATPOW (0.4%), NTPC (0.6%), NHPC (0.7%), SJVLIM (0.6%), NTPGRE (1.7%), +7 more          |
-| State-owned (PSU) | 19.3%      | 25.0% | OK        | ONGC (1.3%), GAIL (1.8%), HINPET (0.8%), PETLNG (0.7%), NTPC (0.6%), +7 more            |
-| Precious metals   | 8.7%       | 25.0% | OK        | ICIGOL (4.2%), ICIPSE (4.6%)                                                            |
+| Financials        | 29.0%      | 25.0% | ⚠️ BREACH | FEDBAN (2.6%), HDFBAN (17.1%), KOTAKBKETF (0.3%), JIOFIN (1.7%), TATCAP (2.4%), +1 more |
+| Energy & Power    | 28.5%      | 25.0% | ⚠️ BREACH | TATPOW (0.4%), NTPC (0.6%), NHPC (0.7%), SJVLIM (0.6%), NTPGRE (1.7%), +7 more          |
+| State-owned (PSU) | 19.4%      | 25.0% | OK        | ONGC (1.3%), GAIL (1.8%), HINPET (0.8%), PETLNG (0.7%), NTPC (0.6%), +7 more            |
+| Precious metals   | 8.6%       | 25.0% | OK        | ICIGOL (4.2%), ICIPSE (4.4%)                                                            |
 
 ### ETF Look-Through Effective Exposure
 
@@ -133,28 +133,28 @@ Combined direct stock holdings plus indirect exposure via Nifty 50 (`ICINIF`) an
 
 | Symbol   | Direct Weight   | Effective Weight   | Indirect Source                          |
 |:---------|:----------------|:-------------------|:-----------------------------------------|
-| HDFBAN   | 17.1%           | 17.59%             | +0.44% via ICINIF, +0.09% via KOTAKBKETF |
-| RELIND   | 15.4%           | 15.70%             | +0.32% via ICINIF                        |
-| WIPRO    | 6.7%            | 6.68%              | Direct only                              |
-| TATGLO   | 5.2%            | 5.16%              | Direct only                              |
-| BHAELE   | 5.1%            | 5.09%              | Direct only                              |
+| HDFBAN   | 17.1%           | 17.60%             | +0.44% via ICINIF, +0.09% via KOTAKBKETF |
+| RELIND   | 15.5%           | 15.86%             | +0.33% via ICINIF                        |
+| WIPRO    | 6.6%            | 6.55%              | Direct only                              |
+| BHAELE   | 5.1%            | 5.12%              | Direct only                              |
+| TATGLO   | 5.1%            | 5.11%              | Direct only                              |
 | LIC      | 4.9%            | 4.94%              | Direct only                              |
-| ICIPSE   | 4.6%            | 4.57%              | Direct only                              |
-| ICIGOL   | 4.2%            | 4.17%              | Direct only                              |
-| JSWENE   | 4.0%            | 4.00%              | Direct only                              |
-| ICINIF   | 3.8%            | 3.80%              | Direct only                              |
-| LGELEC   | 3.4%            | 3.40%              | Direct only                              |
+| ICIPSE   | 4.4%            | 4.39%              | Direct only                              |
+| ICIGOL   | 4.2%            | 4.20%              | Direct only                              |
+| JSWENE   | 4.0%            | 4.01%              | Direct only                              |
+| ICINIF   | 3.8%            | 3.83%              | Direct only                              |
+| LGELEC   | 3.5%            | 3.48%              | Direct only                              |
 | IDECEL   | 2.7%            | 2.73%              | Direct only                              |
 | FEDBAN   | 2.6%            | 2.61%              | +0.01% via KOTAKBKETF                    |
-| ASHLEY   | 2.4%            | 2.41%              | Direct only                              |
-| TATCAP   | 2.3%            | 2.33%              | Direct only                              |
+| ASHLEY   | 2.4%            | 2.40%              | Direct only                              |
+| TATCAP   | 2.4%            | 2.36%              | Direct only                              |
 
 *Showing top 15 of 47 holdings by effective weight.*
 
 ### Core / Satellite Portfolio Structure
 
-* **Core Allocation (Index ETFs)**: **5.1%** (Target: 50.0%, Gap: +44.9%) across 3 index ETFs
-* **Satellite Allocation (Stocks & Thematic ETFs)**: **94.9%** across **31 holdings** (Target: ≤15, Excess: +16)
+* **Core Allocation (Index ETFs)**: **5.2%** (Target: 50.0%, Gap: +44.8%) across 3 index ETFs
+* **Satellite Allocation (Stocks & Thematic ETFs)**: **94.8%** across **31 holdings** (Target: ≤15, Excess: +16)
 
 #### Core Holdings (Passive Index Foundation)
 
@@ -162,43 +162,43 @@ Combined direct stock holdings plus indirect exposure via Nifty 50 (`ICINIF`) an
 |:---------|:-----------------|:---------|:--------|-------------:|
 | ICINIF   | Index ETF (Core) | 3.8%     | ₹25,140 |            4 |
 | MIR150   | Index ETF (Core) | 0.7%     | ₹4,524  |            4 |
-| HDF250   | Index ETF (Core) | 0.7%     | ₹4,376  |            4 |
+| HDF250   | Index ETF (Core) | 0.7%     | ₹4,360  |            4 |
 
 #### Satellite Holdings (Ranked by Conviction & Weight)
 
 | Symbol     | Sector               | Type          |   Conviction | Weight   | Value    | Status         |
 |:-----------|:---------------------|:--------------|-------------:|:---------|:---------|:---------------|
-| HDFBAN     | Banking              | Single Stock  |            5 | 17.1%    | ₹112,970 | Active         |
-| RELIND     | Oil & Gas            | Single Stock  |            5 | 15.4%    | ₹101,764 | Active         |
-| DRREDD     | Pharma               | Single Stock  |            5 | 1.3%     | ₹8,622   | Active         |
-| NTPC       | Power                | Single Stock  |            5 | 0.6%     | ₹3,945   | Active         |
-| WIPRO      | IT                   | Single Stock  |            4 | 6.7%     | ₹44,198  | Active         |
-| LIC        | Insurance            | Single Stock  |            4 | 4.9%     | ₹32,712  | Active         |
-| LGELEC     | Consumer Electronics | Single Stock  |            4 | 3.4%     | ₹22,532  | Active         |
-| FEDBAN     | Banking              | Single Stock  |            4 | 2.6%     | ₹17,208  | Active         |
-| ASHLEY     | Auto                 | Single Stock  |            4 | 2.4%     | ₹15,921  | Active         |
-| TATCAP     | Financial Services   | Single Stock  |            4 | 2.3%     | ₹15,401  | Active         |
-| GAIL       | Oil & Gas            | Single Stock  |            4 | 1.8%     | ₹11,981  | Active         |
-| ONGC       | Oil & Gas            | Single Stock  |            4 | 1.3%     | ₹8,813   | Active         |
-| PETLNG     | Oil & Gas            | Single Stock  |            4 | 0.7%     | ₹4,717   | ⚠️ Consolidate |
-| NIPNIT     | IT                   | Thematic ETF  |            4 | 0.4%     | ₹2,912   | ⚠️ Consolidate |
-| TATPOW     | Power                | Single Stock  |            4 | 0.4%     | ₹2,632   | ⚠️ Consolidate |
-| KOTAKBKETF | Banking              | Thematic ETF  |            4 | 0.3%     | ₹1,998   | ⚠️ Consolidate |
-| TATGLO     | Consumption          | Single Stock  |            3 | 5.2%     | ₹34,122  | ⚠️ Consolidate |
-| BHAELE     | Defense              | Single Stock  |            3 | 5.1%     | ₹33,672  | ⚠️ Consolidate |
-| ICIPSE     | Commodities          | Commodity ETF |            3 | 4.6%     | ₹30,255  | ⚠️ Consolidate |
-| JSWENE     | Power                | Single Stock  |            3 | 4.0%     | ₹26,460  | ⚠️ Consolidate |
-| JIOFIN     | Financial Services   | Single Stock  |            3 | 1.7%     | ₹11,522  | ⚠️ Consolidate |
-| NTPGRE     | Power                | Single Stock  |            3 | 1.7%     | ₹11,226  | ⚠️ Consolidate |
-| HINPET     | Oil & Gas            | Single Stock  |            3 | 0.8%     | ₹5,341   | ⚠️ Consolidate |
+| HDFBAN     | Banking              | Single Stock  |            5 | 17.1%    | ₹112,073 | Active         |
+| RELIND     | Oil & Gas            | Single Stock  |            5 | 15.5%    | ₹101,962 | Active         |
+| DRREDD     | Pharma               | Single Stock  |            5 | 1.3%     | ₹8,302   | Active         |
+| NTPC       | Power                | Single Stock  |            5 | 0.6%     | ₹3,864   | Active         |
+| WIPRO      | IT                   | Single Stock  |            4 | 6.6%     | ₹43,008  | Active         |
+| LIC        | Insurance            | Single Stock  |            4 | 4.9%     | ₹32,400  | Active         |
+| LGELEC     | Consumer Electronics | Single Stock  |            4 | 3.5%     | ₹22,825  | Active         |
+| FEDBAN     | Banking              | Single Stock  |            4 | 2.6%     | ₹17,083  | Active         |
+| ASHLEY     | Auto                 | Single Stock  |            4 | 2.4%     | ₹15,739  | Active         |
+| TATCAP     | Financial Services   | Single Stock  |            4 | 2.4%     | ₹15,525  | Active         |
+| GAIL       | Oil & Gas            | Single Stock  |            4 | 1.8%     | ₹11,729  | Active         |
+| ONGC       | Oil & Gas            | Single Stock  |            4 | 1.3%     | ₹8,663   | Active         |
+| PETLNG     | Oil & Gas            | Single Stock  |            4 | 0.7%     | ₹4,830   | ⚠️ Consolidate |
+| NIPNIT     | IT                   | Thematic ETF  |            4 | 0.4%     | ₹2,785   | ⚠️ Consolidate |
+| TATPOW     | Power                | Single Stock  |            4 | 0.4%     | ₹2,584   | ⚠️ Consolidate |
+| KOTAKBKETF | Banking              | Thematic ETF  |            4 | 0.3%     | ₹2,001   | ⚠️ Consolidate |
+| BHAELE     | Defense              | Single Stock  |            3 | 5.1%     | ₹33,644  | ⚠️ Consolidate |
+| TATGLO     | Consumption          | Single Stock  |            3 | 5.1%     | ₹33,534  | ⚠️ Consolidate |
+| ICIPSE     | Commodities          | Commodity ETF |            3 | 4.4%     | ₹28,828  | ⚠️ Consolidate |
+| JSWENE     | Power                | Single Stock  |            3 | 4.0%     | ₹26,352  | ⚠️ Consolidate |
+| JIOFIN     | Financial Services   | Single Stock  |            3 | 1.7%     | ₹11,474  | ⚠️ Consolidate |
+| NTPGRE     | Power                | Single Stock  |            3 | 1.7%     | ₹11,175  | ⚠️ Consolidate |
+| HINPET     | Oil & Gas            | Single Stock  |            3 | 0.8%     | ₹5,315   | ⚠️ Consolidate |
 | ENGIND     | Infrastructure       | Single Stock  |            3 | 0.7%     | ₹4,866   | ⚠️ Consolidate |
-| NHPC       | Power                | Single Stock  |            3 | 0.7%     | ₹4,344   | ⚠️ Consolidate |
-| SJVLIM     | Power                | Single Stock  |            3 | 0.6%     | ₹3,645   | ⚠️ Consolidate |
-| GUJPPL     | Infrastructure       | Single Stock  |            3 | 0.5%     | ₹3,307   | ⚠️ Consolidate |
+| NHPC       | Power                | Single Stock  |            3 | 0.7%     | ₹4,309   | ⚠️ Consolidate |
+| SJVLIM     | Power                | Single Stock  |            3 | 0.6%     | ₹3,625   | ⚠️ Consolidate |
+| GUJPPL     | Infrastructure       | Single Stock  |            3 | 0.5%     | ₹3,361   | ⚠️ Consolidate |
 | GUJGA      | Oil & Gas            | Single Stock  |            3 | 0.4%     | ₹2,808   | ⚠️ Consolidate |
 | ICIGOL     | Commodities          | Commodity ETF |            2 | 4.2%     | ₹27,577  | ⚠️ Consolidate |
-| IDECEL     | Telecom              | Single Stock  |            2 | 2.7%     | ₹18,045  | ⚠️ Consolidate |
-| SEQSCI     | Pharma               | Single Stock  |            2 | 0.4%     | ₹2,346   | ⚠️ Consolidate |
+| IDECEL     | Telecom              | Single Stock  |            2 | 2.7%     | ₹17,910  | ⚠️ Consolidate |
+| SEQSCI     | Pharma               | Single Stock  |            2 | 0.4%     | ₹2,307   | ⚠️ Consolidate |
 
 
 ### Portfolio Consolidation
@@ -206,19 +206,19 @@ Portfolio holds 34 positions versus target maximum of 15 (`config.max_open_posit
 
 | Symbol     | Sector         | Weight   |   Conviction | Shares to Exit            |
 |:-----------|:---------------|:---------|-------------:|:--------------------------|
-| KOTAKBKETF | Banking        | 0.3%     |            4 | Exit all 30 sh (~₹1,998)  |
-| SEQSCI     | Pharma         | 0.4%     |            2 | Exit all 10 sh (~₹2,346)  |
-| TATPOW     | Power          | 0.4%     |            4 | Exit all 8 sh (~₹2,632)   |
+| KOTAKBKETF | Banking        | 0.3%     |            4 | Exit all 30 sh (~₹2,001)  |
+| SEQSCI     | Pharma         | 0.4%     |            2 | Exit all 10 sh (~₹2,307)  |
+| TATPOW     | Power          | 0.4%     |            4 | Exit all 8 sh (~₹2,584)   |
+| NIPNIT     | IT             | 0.4%     |            4 | Exit all 76 sh (~₹2,785)  |
 | GUJGA      | Oil & Gas      | 0.4%     |            3 | Exit all 7 sh (~₹2,808)   |
-| NIPNIT     | IT             | 0.4%     |            4 | Exit all 76 sh (~₹2,912)  |
-| GUJPPL     | Infrastructure | 0.5%     |            3 | Exit all 20 sh (~₹3,307)  |
-| SJVLIM     | Power          | 0.6%     |            3 | Exit all 67 sh (~₹3,645)  |
-| NHPC       | Power          | 0.7%     |            3 | Exit all 55 sh (~₹4,344)  |
-| HDF250     | Broad Market   | 0.7%     |            4 | Exit all 24 sh (~₹4,376)  |
+| GUJPPL     | Infrastructure | 0.5%     |            3 | Exit all 20 sh (~₹3,361)  |
+| SJVLIM     | Power          | 0.6%     |            3 | Exit all 67 sh (~₹3,625)  |
+| NHPC       | Power          | 0.7%     |            3 | Exit all 55 sh (~₹4,309)  |
+| HDF250     | Broad Market   | 0.7%     |            4 | Exit all 24 sh (~₹4,360)  |
 | MIR150     | Broad Market   | 0.7%     |            4 | Exit all 194 sh (~₹4,524) |
-| PETLNG     | Oil & Gas      | 0.7%     |            4 | Exit all 14 sh (~₹4,717)  |
+| PETLNG     | Oil & Gas      | 0.7%     |            4 | Exit all 14 sh (~₹4,830)  |
 | ENGIND     | Infrastructure | 0.7%     |            3 | Exit all 21 sh (~₹4,866)  |
-| HINPET     | Oil & Gas      | 0.8%     |            3 | Exit all 14 sh (~₹5,341)  |
+| HINPET     | Oil & Gas      | 0.8%     |            3 | Exit all 14 sh (~₹5,315)  |
 
 ### Thesis Governance & Review Status
 All portfolio theses are within their scheduled 3-month review window.
@@ -251,26 +251,26 @@ See `reports/thesis_proposals.md` for proposed invalidation floor increases on m
 | Realised STCG (FY 2026-27 so far)     | ₹0.00       | 20.0%           | Taxable on net short-term gains      |
 | Realised LTCG (FY 2026-27 so far)     | ₹0.00       | 12.5%           | Subject to ₹125,000 annual exemption |
 | Section 112A LTCG Exemption Remaining | ₹125,000.00 | 0.0%            | Limit: ₹125,000 per financial year   |
-| Total Unrealised LTCG (> 365 days)    | ₹50,339.83  | 12.5%           | Open long-term profit inventory      |
-| ⚡ Eligible Tax-Free LTCG to Harvest   | ₹50,339.83  | 0.0% (Zero Tax) | Can be booked tax-free before FY end |
-| Total Unrealised STCG (≤ 365 days)    | ₹8,036.84   | 20.0%           | Short-term unrealised gains          |
+| Total Unrealised LTCG (> 365 days)    | ₹49,007.24  | 12.5%           | Open long-term profit inventory      |
+| ⚡ Eligible Tax-Free LTCG to Harvest   | ₹49,007.24  | 0.0% (Zero Tax) | Can be booked tax-free before FY end |
+| Total Unrealised STCG (≤ 365 days)    | ₹7,551.51   | 20.0%           | Short-term unrealised gains          |
 
 #### Loss-Harvest Candidates (Offset Value)
 
-The following positions carry unrealised capital losses that can be booked to offset taxable STCG/LTCG (Total potential offset: **₹135,756**, Tax savings potential: **₹18,868**):
+The following positions carry unrealised capital losses that can be booked to offset taxable STCG/LTCG (Total potential offset: **₹138,816**, Tax savings potential: **₹19,403**):
 
 | Symbol   |   Shares | CMP      | Avg Cost   | Loss Offset Value   | Term      | Potential Tax Saved   |
 |:---------|---------:|:---------|:-----------|:--------------------|:----------|:----------------------|
-| HDFBAN   |       55 | ₹869.00  | ₹1455.47   | ₹32,256             | LTCG      | ₹4,032                |
-| RELIND   |       27 | ₹1339.00 | ₹2228.99   | ₹24,030             | LTCG      | ₹3,004                |
-| LIC      |       45 | ₹408.90  | ₹895.05    | ₹21,877             | LTCG      | ₹2,735                |
-| ICIPSE   |      193 | ₹156.76  | ₹250.36    | ₹18,064             | STCG      | ₹3,613                |
-| WIPRO    |       70 | ₹200.90  | ₹453.66    | ₹17,693             | LTCG/STCG | ₹2,217                |
+| HDFBAN   |       55 | ₹862.10  | ₹1455.47   | ₹32,636             | LTCG      | ₹4,079                |
+| RELIND   |       27 | ₹1341.60 | ₹2228.99   | ₹23,960             | LTCG      | ₹2,995                |
+| LIC      |       45 | ₹405.00  | ₹895.05    | ₹22,052             | LTCG      | ₹2,757                |
+| ICIPSE   |      193 | ₹149.37  | ₹250.36    | ₹19,490             | STCG      | ₹3,898                |
+| WIPRO    |      170 | ₹195.49  | ₹304.31    | ₹18,500             | LTCG/STCG | ₹2,358                |
 | ICIGOL   |      250 | ₹110.31  | ₹138.24    | ₹6,983              | STCG      | ₹1,397                |
-| JSWENE   |       28 | ₹490.00  | ₹668.00    | ₹4,984              | LTCG      | ₹623                  |
-| JIOFIN   |       28 | ₹217.40  | ₹344.38    | ₹3,556              | LTCG      | ₹444                  |
-| ASHLEY   |       41 | ₹150.20  | ₹215.55    | ₹2,679              | LTCG      | ₹335                  |
-| SJVLIM   |       67 | ₹54.40   | ₹86.95     | ₹2,181              | LTCG      | ₹273                  |
+| JSWENE   |       28 | ₹488.00  | ₹668.00    | ₹5,040              | LTCG      | ₹630                  |
+| JIOFIN   |       28 | ₹216.50  | ₹344.38    | ₹3,581              | LTCG      | ₹448                  |
+| ASHLEY   |       41 | ₹148.48  | ₹215.55    | ₹2,750              | LTCG      | ₹344                  |
+| SJVLIM   |       67 | ₹54.11   | ₹86.95     | ₹2,200              | LTCG      | ₹275                  |
 
 *Showing top 10 of 17 loss-harvest candidates.*
 
