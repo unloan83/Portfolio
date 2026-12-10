@@ -3,8 +3,8 @@
 ### Portfolio Performance vs Benchmark
 
 * **First Recorded Trade**: 2021-04-16
-* **Valuation Date**: 2026-12-09
-* **Portfolio XIRR**: **-4.04%** (Current Traded Positions Value: ₹510,839)
+* **Valuation Date**: 2026-12-10
+* **Portfolio XIRR**: **-4.03%** (Current Traded Positions Value: ₹510,839)
 * **Benchmark XIRR**: **8.41%** (Simulated Benchmark Value: ₹692,715)
 * *Benchmark: Nifty 50 (^NSEI; Nifty 50 TRI is not available on Yahoo Finance)*
 
@@ -12,37 +12,37 @@
 
 | Symbol     |   Held Qty |   Traded Qty | Current Value   | XIRR    | History              |
 |:-----------|-----------:|-------------:|:----------------|:--------|:---------------------|
-| NIPNIT     |         76 |           76 | ₹2,936          | 42.61%  | Full                 |
-| KOTAKBKETF |         30 |           30 | ₹2,001          | 40.45%  | Full                 |
-| FEDBAN     |         48 |           48 | ₹17,232         | 32.17%  | Full                 |
-| IDECEL     |       1500 |         1500 | ₹17,925         | 29.48%  | Full                 |
-| GAIL       |         61 |           61 | ₹12,261         | 23.46%  | Full                 |
-| ICINIF     |         86 |           86 | ₹25,361         | 19.23%  | Full                 |
-| GUJPPL     |         20 |           20 | ₹3,361          | 16.49%  | Full                 |
-| ENGIND     |         21 |           21 | ₹4,866          | 15.12%  | Full                 |
-| SEQSCI     |         10 |           10 | ₹2,313          | 15.11%  | Full                 |
-| BHAELE     |         80 |           48 | ₹19,644         | 15.06%  | Partial (48/80 sh)   |
-| DRREDD     |          6 |            6 | ₹8,681          | 12.00%  | Full                 |
-| NHPC       |         55 |           55 | ₹4,378          | 11.13%  | Full                 |
-| HDF250     |         24 |           24 | ₹4,384          | 8.33%   | Full                 |
+| NIPNIT     |         76 |           76 | ₹2,936          | 42.33%  | Full                 |
+| KOTAKBKETF |         30 |           30 | ₹2,001          | 40.06%  | Full                 |
+| FEDBAN     |         48 |           48 | ₹17,232         | 32.14%  | Full                 |
+| IDECEL     |       1500 |         1500 | ₹17,925         | 29.42%  | Full                 |
+| GAIL       |         61 |           61 | ₹12,261         | 23.41%  | Full                 |
+| ICINIF     |         86 |           86 | ₹25,361         | 19.12%  | Full                 |
+| GUJPPL     |         20 |           20 | ₹3,361          | 16.48%  | Full                 |
+| ENGIND     |         21 |           21 | ₹4,866          | 15.10%  | Full                 |
+| SEQSCI     |         10 |           10 | ₹2,313          | 15.10%  | Full                 |
+| BHAELE     |         80 |           48 | ₹19,644         | 15.04%  | Partial (48/80 sh)   |
+| DRREDD     |          6 |            6 | ₹8,681          | 11.98%  | Full                 |
+| NHPC       |         55 |           55 | ₹4,378          | 11.12%  | Full                 |
+| HDF250     |         24 |           24 | ₹4,384          | 8.28%   | Full                 |
 | TATGLO     |         30 |           30 | ₹34,644         | 7.76%   | Full                 |
-| NTPC       |         12 |           12 | ₹3,870          | 5.46%   | Full                 |
-| TATPOW     |          8 |            8 | ₹2,622          | 5.23%   | Full                 |
+| NTPC       |         12 |           12 | ₹3,870          | 5.45%   | Full                 |
+| TATPOW     |          8 |            8 | ₹2,622          | 5.22%   | Full                 |
 | PETLNG     |         14 |           14 | ₹4,754          | 4.36%   | Full                 |
 | HINPET     |         14 |           14 | ₹5,432          | 2.68%   | Full                 |
-| MIR150     |        194 |          194 | ₹4,551          | 2.52%   | Full                 |
+| MIR150     |        194 |          194 | ₹4,551          | 2.51%   | Full                 |
 | JSWENE     |         54 |           54 | ₹26,528         | -0.87%  | Full                 |
-| ONGC       |         39 |           39 | ₹8,775          | -5.43%  | Full                 |
+| ONGC       |         39 |           39 | ₹8,775          | -5.42%  | Full                 |
 | RELIND     |         76 |           74 | ₹98,205         | -7.18%  | Partial (74/76 sh)   |
-| GUJGA      |          7 |            7 | ₹2,808          | -7.36%  | Full                 |
-| ASHLEY     |        106 |           53 | ₹8,045          | -8.42%  | Partial (53/106 sh)  |
-| HDFBAN     |        130 |           75 | ₹65,318         | -8.86%  | Partial (75/130 sh)  |
-| SJVLIM     |         67 |           67 | ₹3,606          | -14.70% | Full                 |
-| WIPRO      |        220 |          170 | ₹34,401         | -15.87% | Partial (170/220 sh) |
-| JIOFIN     |         53 |           28 | ₹6,000          | -17.62% | Partial (28/53 sh)   |
-| ICIGOL     |        250 |          250 | ₹27,375         | -26.36% | Full                 |
-| ICIPSE     |        193 |          193 | ₹30,112         | -46.05% | Full                 |
-| LIC        |         80 |           45 | ₹18,450         | -48.75% | Partial (45/80 sh)   |
+| GUJGA      |          7 |            7 | ₹2,808          | -7.35%  | Full                 |
+| ASHLEY     |        106 |           53 | ₹8,045          | -8.41%  | Partial (53/106 sh)  |
+| HDFBAN     |        130 |           75 | ₹65,318         | -8.85%  | Partial (75/130 sh)  |
+| SJVLIM     |         67 |           67 | ₹3,606          | -14.69% | Full                 |
+| WIPRO      |        220 |          170 | ₹34,401         | -15.85% | Partial (170/220 sh) |
+| JIOFIN     |         53 |           28 | ₹6,000          | -17.61% | Partial (28/53 sh)   |
+| ICIGOL     |        250 |          250 | ₹27,375         | -26.28% | Full                 |
+| ICIPSE     |        193 |          193 | ₹30,112         | -45.93% | Full                 |
+| LIC        |         80 |           45 | ₹18,450         | -48.67% | Partial (45/80 sh)   |
 
 #### Trade History Coverage Gaps
 
