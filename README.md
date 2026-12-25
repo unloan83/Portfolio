@@ -1,48 +1,48 @@
-# Orchestrated Multi-Agent Portfolio Audit - 2026-12-24
+# Orchestrated Multi-Agent Portfolio Audit - 2026-12-25
 
 ### Portfolio Performance vs Benchmark
 
 * **First Recorded Trade**: 2021-04-16
-* **Valuation Date**: 2026-12-24
-* **Portfolio XIRR**: **-5.80%** (Current Traded Positions Value: ₹488,632)
-* **Benchmark XIRR**: **7.27%** (Simulated Benchmark Value: ₹675,221)
+* **Valuation Date**: 2026-12-25
+* **Portfolio XIRR**: **-5.81%** (Current Traded Positions Value: ₹488,470)
+* **Benchmark XIRR**: **7.26%** (Simulated Benchmark Value: ₹675,221)
 * *Benchmark: Nifty 50 (^NSEI; Nifty 50 TRI is not available on Yahoo Finance)*
 
 #### Holding-Level XIRR (From Trade Cash Flows)
 
 | Symbol     |   Held Qty |   Traded Qty | Current Value   | XIRR    | History              |
 |:-----------|-----------:|-------------:|:----------------|:--------|:---------------------|
-| FEDBAN     |         48 |           48 | ₹16,373         | 29.71%  | Full                 |
-| KOTAKBKETF |         30 |           30 | ₹1,961          | 28.14%  | Full                 |
-| IDECEL     |       1500 |         1500 | ₹16,245         | 21.52%  | Full                 |
-| NIPNIT     |         76 |           76 | ₹2,671          | 16.59%  | Full                 |
-| BHAELE     |         80 |           48 | ₹19,795         | 15.12%  | Partial (48/80 sh)   |
-| GUJPPL     |         20 |           20 | ₹3,182          | 14.93%  | Full                 |
-| ENGIND     |         21 |           21 | ₹4,866          | 14.78%  | Full                 |
-| SEQSCI     |         10 |           10 | ₹2,229          | 14.04%  | Full                 |
-| ICINIF     |         86 |           86 | ₹24,858         | 13.15%  | Full                 |
-| GAIL       |         61 |           61 | ₹11,017         | 13.01%  | Full                 |
-| NHPC       |         55 |           55 | ₹4,206          | 9.53%   | Full                 |
-| TATGLO     |         30 |           30 | ₹34,200         | 7.42%   | Full                 |
-| DRREDD     |          6 |            6 | ₹7,977          | 6.73%   | Full                 |
-| HDF250     |         24 |           24 | ₹4,328          | 4.89%   | Full                 |
+| FEDBAN     |         48 |           48 | ₹16,373         | 29.68%  | Full                 |
+| KOTAKBKETF |         30 |           30 | ₹1,961          | 27.91%  | Full                 |
+| IDECEL     |       1500 |         1500 | ₹16,245         | 21.48%  | Full                 |
+| NIPNIT     |         76 |           76 | ₹2,671          | 16.50%  | Full                 |
+| BHAELE     |         80 |           48 | ₹19,795         | 15.11%  | Partial (48/80 sh)   |
+| GUJPPL     |         20 |           20 | ₹3,182          | 14.92%  | Full                 |
+| ENGIND     |         21 |           21 | ₹4,866          | 14.76%  | Full                 |
+| SEQSCI     |         10 |           10 | ₹2,229          | 14.03%  | Full                 |
+| GAIL       |         61 |           61 | ₹11,017         | 12.98%  | Full                 |
+| ICINIF     |         86 |           86 | ₹24,697         | 11.68%  | Full                 |
+| NHPC       |         55 |           55 | ₹4,206          | 9.52%   | Full                 |
+| TATGLO     |         30 |           30 | ₹34,200         | 7.41%   | Full                 |
+| DRREDD     |          6 |            6 | ₹7,977          | 6.72%   | Full                 |
+| HDF250     |         24 |           24 | ₹4,328          | 4.86%   | Full                 |
 | NTPC       |         12 |           12 | ₹3,794          | 4.70%   | Full                 |
-| PETLNG     |         14 |           14 | ₹4,759          | 4.32%   | Full                 |
+| PETLNG     |         14 |           14 | ₹4,759          | 4.31%   | Full                 |
 | TATPOW     |          8 |            8 | ₹2,535          | 4.01%   | Full                 |
-| HINPET     |         14 |           14 | ₹5,505          | 3.33%   | Full                 |
+| HINPET     |         14 |           14 | ₹5,505          | 3.32%   | Full                 |
 | JSWENE     |         54 |           54 | ₹25,655         | -1.97%  | Full                 |
-| MIR150     |        194 |          194 | ₹4,433          | -2.94%  | Full                 |
-| GUJGA      |          7 |            7 | ₹2,808          | -7.21%  | Full                 |
-| ONGC       |         39 |           39 | ₹8,445          | -7.91%  | Full                 |
+| MIR150     |        194 |          194 | ₹4,433          | -2.93%  | Full                 |
+| GUJGA      |          7 |            7 | ₹2,808          | -7.20%  | Full                 |
+| ONGC       |         39 |           39 | ₹8,445          | -7.89%  | Full                 |
 | HDFBAN     |        130 |           75 | ₹64,485         | -9.06%  | Partial (75/130 sh)  |
-| RELIND     |         76 |           74 | ₹90,931         | -9.81%  | Partial (74/76 sh)   |
-| SJVLIM     |         67 |           67 | ₹4,167          | -10.38% | Full                 |
-| ASHLEY     |        106 |           53 | ₹7,447          | -10.71% | Partial (53/106 sh)  |
-| JIOFIN     |         53 |           28 | ₹5,687          | -19.12% | Partial (28/53 sh)   |
-| WIPRO      |        220 |          170 | ₹30,962         | -19.84% | Partial (170/220 sh) |
-| ICIGOL     |        250 |          250 | ₹26,698         | -27.50% | Full                 |
-| ICIPSE     |        193 |          193 | ₹28,344         | -48.35% | Full                 |
-| LIC        |         80 |           45 | ₹18,068         | -48.47% | Partial (45/80 sh)   |
+| RELIND     |         76 |           74 | ₹90,931         | -9.80%  | Partial (74/76 sh)   |
+| SJVLIM     |         67 |           67 | ₹4,167          | -10.37% | Full                 |
+| ASHLEY     |        106 |           53 | ₹7,447          | -10.70% | Partial (53/106 sh)  |
+| JIOFIN     |         53 |           28 | ₹5,687          | -19.10% | Partial (28/53 sh)   |
+| WIPRO      |        220 |          170 | ₹30,962         | -19.81% | Partial (170/220 sh) |
+| ICIGOL     |        250 |          250 | ₹26,698         | -27.42% | Full                 |
+| ICIPSE     |        193 |          193 | ₹28,344         | -48.23% | Full                 |
+| LIC        |         80 |           45 | ₹18,068         | -48.39% | Partial (45/80 sh)   |
 
 #### Trade History Coverage Gaps
 
@@ -69,7 +69,7 @@
 | ICIPSE     | Commodities          | 4.5%     | -41.55%        | N/A             | SELL        | Exit all 193 sh (~₹28,344)          | Thesis invalidated: Price ₹146.86 <= invalidation price ₹231.16.                                                                                                                                                                                               | INVALIDATED     |            3 |
 | ICIGOL     | Commodities          | 4.2%     | -23.03%        | N/A             | SELL        | Exit all 250 sh (~₹26,698)          | Thesis invalidated: Price ₹106.79 <= invalidation price ₹131.80.                                                                                                                                                                                               | INVALIDATED     |            2 |
 | JSWENE     | Power                | 4.0%     | -6.61%         | N/A             | SELL        | Exit all 54 sh (~₹25,655)           | Trend exit: month-end close ₹478.20 < 10-month average ₹523.98. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                    | INTACT          |            3 |
-| ICINIF     | Broad Market         | 3.9%     | +6.63%         | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +6.63%, position weight 3.9%; conviction (4/5) thesis INTACT above invalidation (₹238.55).                                                                                                                | INTACT          |            4 |
+| ICINIF     | Broad Market         | 3.9%     | +5.94%         | N/A             | HOLD        | Hold                                | Position hold: Technical trend BULLISH, total return +5.94%, position weight 3.9%; conviction (4/5) thesis INTACT above invalidation (₹238.55).                                                                                                                | INTACT          |            4 |
 | LGELEC     | Consumer Electronics | 3.4%     | +45.49%        | N/A             | HOLD        | Hold                                | Consolidation hold: Price ₹1658.60 moving sideways between 50 DMA (₹1724.73) and 200 DMA (₹1615.91); conviction (4/5) thesis INTACT above invalidation (₹1003.20).                                                                                             | INTACT          |            4 |
 | FEDBAN     | Banking              | 2.6%     | +127.57%       | ₹264.63         | HOLD        | Hold                                | Consolidation hold: Price ₹341.10 moving sideways between 50 DMA (₹349.39) and 200 DMA (₹323.28); conviction (4/5) thesis INTACT above invalidation (₹131.90).                                                                                                 | INTACT          |            4 |
 | IDECEL     | Telecom              | 2.6%     | +46.55%        | N/A             | SELL        | Exit all 1500 sh (~₹16,245)         | Trend exit: month-end close ₹11.64 < 10-month average ₹12.16. Sell and hold cash; re-entry is signalled when a month-end close is back above the average.                                                                                                      | INTACT          |            2 |
@@ -134,20 +134,20 @@ Combined direct stock holdings plus indirect exposure via Nifty 50 (`ICINIF`) an
 | Symbol   | Direct Weight   | Effective Weight   | Indirect Source                          |
 |:---------|:----------------|:-------------------|:-----------------------------------------|
 | HDFBAN   | 17.6%           | 18.14%             | +0.45% via ICINIF, +0.09% via KOTAKBKETF |
-| RELIND   | 14.7%           | 15.03%             | +0.33% via ICINIF                        |
+| RELIND   | 14.7%           | 15.04%             | +0.33% via ICINIF                        |
 | WIPRO    | 6.3%            | 6.31%              | Direct only                              |
-| TATGLO   | 5.4%            | 5.38%              | Direct only                              |
-| BHAELE   | 5.2%            | 5.19%              | Direct only                              |
+| TATGLO   | 5.4%            | 5.39%              | Direct only                              |
+| BHAELE   | 5.2%            | 5.20%              | Direct only                              |
 | LIC      | 5.1%            | 5.06%              | Direct only                              |
 | ICIPSE   | 4.5%            | 4.46%              | Direct only                              |
 | ICIGOL   | 4.2%            | 4.20%              | Direct only                              |
 | JSWENE   | 4.0%            | 4.04%              | Direct only                              |
-| ICINIF   | 3.9%            | 3.91%              | Direct only                              |
-| LGELEC   | 3.4%            | 3.39%              | Direct only                              |
+| ICINIF   | 3.9%            | 3.89%              | Direct only                              |
+| LGELEC   | 3.4%            | 3.40%              | Direct only                              |
 | FEDBAN   | 2.6%            | 2.59%              | +0.01% via KOTAKBKETF                    |
 | IDECEL   | 2.6%            | 2.56%              | Direct only                              |
 | TATCAP   | 2.4%            | 2.44%              | Direct only                              |
-| ASHLEY   | 2.3%            | 2.34%              | Direct only                              |
+| ASHLEY   | 2.3%            | 2.35%              | Direct only                              |
 
 *Showing top 15 of 47 holdings by effective weight.*
 
@@ -160,7 +160,7 @@ Combined direct stock holdings plus indirect exposure via Nifty 50 (`ICINIF`) an
 
 | Symbol   | Category         | Weight   | Value   |   Conviction |
 |:---------|:-----------------|:---------|:--------|-------------:|
-| ICINIF   | Index ETF (Core) | 3.9%     | ₹24,858 |            4 |
+| ICINIF   | Index ETF (Core) | 3.9%     | ₹24,697 |            4 |
 | MIR150   | Index ETF (Core) | 0.7%     | ₹4,433  |            4 |
 | HDF250   | Index ETF (Core) | 0.7%     | ₹4,328  |            4 |
 
@@ -253,7 +253,7 @@ See `reports/thesis_proposals.md` for proposed invalidation floor increases on m
 | Section 112A LTCG Exemption Remaining | ₹125,000.00 | 0.0%            | Limit: ₹125,000 per financial year   |
 | Total Unrealised LTCG (> 365 days)    | ₹43,607.85  | 12.5%           | Open long-term profit inventory      |
 | ⚡ Eligible Tax-Free LTCG to Harvest   | ₹43,607.85  | 0.0% (Zero Tax) | Can be booked tax-free before FY end |
-| Total Unrealised STCG (≤ 365 days)    | ₹5,925.29   | 20.0%           | Short-term unrealised gains          |
+| Total Unrealised STCG (≤ 365 days)    | ₹5,763.61   | 20.0%           | Short-term unrealised gains          |
 
 #### Loss-Harvest Candidates (Offset Value)
 
